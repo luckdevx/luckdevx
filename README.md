@@ -24,6 +24,18 @@ Software engineer building infrastructure, developer tooling, and local-first ru
   npx quota-guard --upstream https://api.openai.com --fallback http://127.0.0.1:11434
   ```
 
+- **[mcp-git-chronicle](https://github.com/luckdevx/mcp-git-chronicle)** `[TypeScript / Model Context Protocol / Stdio]`
+  Zero-dependency Model Context Protocol (MCP) server providing deep Git archaeology, churn hotspot detection, and co-change coupling analysis to AI coding agents (OpenCode, Cursor, Claude Code).
+  ```bash
+  npx mcp-git-chronicle
+  ```
+
+- **[prompt-diff](https://github.com/luckdevx/prompt-diff)** `[TypeScript / Diff Engine / AgentOps]`
+  Semantic diff engine and prompt smell regression detector for AI agent system prompts. Evaluates token drift, flags weak negations, pleading phrases, and prompt bloat before releasing prompt updates.
+  ```bash
+  npx prompt-diff base_prompt.md pr_prompt.md
+  ```
+
 - **[git-pulse](https://github.com/luckdevx/git-pulse)** `[TypeScript / Git Plumbing / SVG]`
   Zero-API, offline Git activity card generator. Analyzes local commits, line churn, and hourly commit distribution to render dark-mode SVG vector cards directly for READMEs and profiles with zero network dependencies.
   ```bash
@@ -49,6 +61,6 @@ Software engineer building infrastructure, developer tooling, and local-first ru
 ### Systems & Runtimes
 
 - **Core**: TypeScript, Node.js, Bun, Rust, Go
-- **Protocols & Runtimes**: Model Context Protocol (MCP), OpenCode Extensibility API, HTTP SSE Streaming
+- **Protocols & Runtimes**: Model Context Protocol (MCP), OpenCode Extensibility API, HTTP SSE Streaming, JSON-RPC 2.0
 - **Persistence & State**: SQLite, Local IPC, JSON Schema
-- **Focus**: Multi-agent orchestration, CLI tooling, AST parsing, Circuit breakers
+- **Focus**: Multi-agent orchestration, CLI tooling, AST parsing, Circuit breakers, AgentOps
