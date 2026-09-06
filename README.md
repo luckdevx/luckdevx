@@ -4,28 +4,37 @@ Software engineer building infrastructure, developer tooling, and local-first ru
 
 ---
 
-### Featured Projects
+### Featured Open Source Tooling
 
 - **[skill-lint](https://github.com/luckdevx/skill-lint)** `[TypeScript / CLI / AST]`
-  Zero-dependency linter and token-budget estimator for agent skills (`SKILL.md`). Enforces imperative frontmatter rules, detects broken local file links, and calculates context overhead before agents burn tokens.
+  Zero-dependency linter and token-budget estimator for AI agent specifications (`SKILL.md`). Enforces imperative frontmatter rules, detects broken local file links, and calculates context overhead before agents burn tokens.
   ```bash
   npx skill-lint ./skills --strict
   ```
 
-- **[opencode-antigravity](https://github.com/luckdevx/opencode-antigravity)** `[TypeScript / Node.js / OpenCode Extension]`
-  Auth provider and multi-account gateway integration for OpenCode. Automates credentials refresh, session persistence, and multi-model fallback routines across distributed provider quotas.
+- **[context-trimmer](https://github.com/luckdevx/context-trimmer)** `[TypeScript / AST Compiler API]`
+  High-performance code skeletonizer for coding agents. Parses TypeScript, JavaScript, and Python into ASTs and strips function bodies while preserving types, signatures, and docstrings — saving 60–80% of prompt tokens.
   ```bash
-  npm i -g opencode-antigravity
+  npx context-trimmer ./src --stats
   ```
+
+- **[quota-guard](https://github.com/luckdevx/quota-guard)** `[TypeScript / HTTP Proxy / Circuit Breaker]`
+  Local, zero-latency reverse proxy and circuit breaker for LLM client tools. Intercepts `429 Too Many Requests` in real-time, streaming uninterrupted failovers to local engines (Ollama/vLLM) without breaking agent loops.
+  ```bash
+  npx quota-guard --upstream https://api.openai.com --fallback http://127.0.0.1:11434
+  ```
+
+- **[git-pulse](https://github.com/luckdevx/git-pulse)** `[TypeScript / Git Plumbing / SVG]`
+  Zero-API, offline Git activity card generator. Analyzes local commits, line churn, and hourly commit distribution to render dark-mode SVG vector cards directly for READMEs and profiles with zero network dependencies.
+  ```bash
+  npx git-pulse --days 90 --out pulse.svg
+  ```
+
+- **[opencode-antigravity](https://github.com/luckdevx/opencode-antigravity)** `[TypeScript / OpenCode Extension]`
+  Auth provider and multi-account gateway integration for OpenCode. Automates credentials refresh, session persistence, and multi-model fallback routines across distributed provider quotas.
 
 - **[skillmaxx](https://github.com/luckdevx/skillmaxx)** `[TypeScript / CLI / Project Inspection]`
   Deterministic skill discovery engine for coding agents. Inspects project topology and injects scoped agent instructions with zero hallucinated configurations.
-  ```bash
-  npx skillmaxx
-  ```
-
-- **[quota-guard](https://github.com/luckdevx/quota-guard)** `[Node.js / HTTP Proxy / Circuit Breaker]`
-  Local, zero-latency reverse proxy and circuit breaker for LLM client tools. Intercepts `429 Too Many Requests` and quotas exhaustion in real-time, streaming uninterrupted failovers to local models (Ollama/vLLM) without breaking agent loops.
 
 ---
 
