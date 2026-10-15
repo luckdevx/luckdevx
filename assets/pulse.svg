@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="210" viewBox="0 0 440 210" fill="none">
+  <style>
+    .bg { fill: #0d1117; stroke: #30363d; stroke-width: 1; rx: 8px; }
+    .header { font: 600 14px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #58a6ff; }
+    .label { font: 500 11px ui-monospace, SFMono-Regular, monospace; fill: #8b949e; }
+    .val { font: 600 12px ui-monospace, SFMono-Regular, monospace; fill: #f0f6fc; }
+    .added { fill: #3fb950; font-weight: 600; font-family: monospace; font-size: 11px; }
+    .deleted { fill: #f85149; font-weight: 600; font-family: monospace; font-size: 11px; }
+    .axis { font: 400 9px ui-monospace, monospace; fill: #6e7681; }
+  </style>
+  <rect width="438" height="208" x="1" y="1" class="bg"/>
+  
+  <!-- Header -->
+  <text x="24" y="32" class="header">⚡ luckdevx Git Activity Pulse</text>
+
+  <!-- Metrics Grid -->
+  <text x="24" y="62" class="label">Commits: <tspan class="val">21</tspan></text>
+  <text x="135" y="62" class="label">Active Days: <tspan class="val">4</tspan></text>
+  <text x="250" y="62" class="added">+47,665</text>
+  <text x="340" y="62" class="deleted">-1,100</text>
+
+  <!-- Hourly Punchcard Chart -->
+  <g class="chart">
+    <rect x="35" y="142" width="10" height="3" rx="2" fill="#21262d"><title>0:00 - 0 commits</title></rect><rect x="49" y="142" width="10" height="3" rx="2" fill="#21262d"><title>1:00 - 0 commits</title></rect><rect x="63" y="136" width="10" height="9" rx="2" fill="#238636"><title>2:00 - 1 commits</title></rect><rect x="77" y="142" width="10" height="3" rx="2" fill="#21262d"><title>3:00 - 0 commits</title></rect><rect x="91" y="142" width="10" height="3" rx="2" fill="#21262d"><title>4:00 - 0 commits</title></rect><rect x="105" y="142" width="10" height="3" rx="2" fill="#21262d"><title>5:00 - 0 commits</title></rect><rect x="119" y="142" width="10" height="3" rx="2" fill="#21262d"><title>6:00 - 0 commits</title></rect><rect x="133" y="142" width="10" height="3" rx="2" fill="#21262d"><title>7:00 - 0 commits</title></rect><rect x="147" y="142" width="10" height="3" rx="2" fill="#21262d"><title>8:00 - 0 commits</title></rect><rect x="161" y="118" width="10" height="27" rx="2" fill="#238636"><title>9:00 - 3 commits</title></rect><rect x="175" y="109" width="10" height="36" rx="2" fill="#238636"><title>10:00 - 4 commits</title></rect><rect x="189" y="142" width="10" height="3" rx="2" fill="#21262d"><title>11:00 - 0 commits</title></rect><rect x="203" y="142" width="10" height="3" rx="2" fill="#21262d"><title>12:00 - 0 commits</title></rect><rect x="217" y="142" width="10" height="3" rx="2" fill="#21262d"><title>13:00 - 0 commits</title></rect><rect x="231" y="142" width="10" height="3" rx="2" fill="#21262d"><title>14:00 - 0 commits</title></rect><rect x="245" y="142" width="10" height="3" rx="2" fill="#21262d"><title>15:00 - 0 commits</title></rect><rect x="259" y="142" width="10" height="3" rx="2" fill="#21262d"><title>16:00 - 0 commits</title></rect><rect x="273" y="142" width="10" height="3" rx="2" fill="#21262d"><title>17:00 - 0 commits</title></rect><rect x="287" y="136" width="10" height="9" rx="2" fill="#238636"><title>18:00 - 1 commits</title></rect><rect x="301" y="127" width="10" height="18" rx="2" fill="#238636"><title>19:00 - 2 commits</title></rect><rect x="315" y="136" width="10" height="9" rx="2" fill="#238636"><title>20:00 - 1 commits</title></rect><rect x="329" y="100" width="10" height="45" rx="2" fill="#238636"><title>21:00 - 5 commits</title></rect><rect x="343" y="142" width="10" height="3" rx="2" fill="#21262d"><title>22:00 - 0 commits</title></rect><rect x="357" y="109" width="10" height="36" rx="2" fill="#238636"><title>23:00 - 4 commits</title></rect>
+  </g>
+  <text x="35" y="162" class="axis">00h</text>
+  <text x="189" y="162" class="axis">12h</text>
+  <text x="352" y="162" class="axis">23h</text>
+
+  <!-- Footer -->
+  <text x="24" y="190" class="label">Top Filetypes: <tspan class="val">.ts, .md, .json, .yml, .sh</tspan></text>
+</svg>
